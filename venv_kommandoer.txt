@@ -1,0 +1,25 @@
+# Lag virtuelt miljø (kun én gang per prosjekt)
+python3.11 -m venv venv
+
+# Aktiver virtuelt miljø
+
+# macOS / Linux:
+source venv/bin/activate
+
+# Windows (CMD):
+venv\Scripts\activate.bat
+
+# Windows (PowerShell):
+venv\Scripts\Activate.ps1
+
+# Installer nødvendige pakker (kun når du trenger nye pakker)
+pip install numpy opencv-python ultralytics seaborn
+
+# Lag krav-fil for deling (f.eks. til GitHub)
+pip freeze > requirements.txt
+
+# Installer fra krav-fil (når prosjekt lastes ned igjen)
+pip install -r requirements.txt
+
+# Deaktiver virtuelt miljø (når du er ferdig)
+deactivate
