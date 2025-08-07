@@ -1,0 +1,11 @@
+# Ignorer virtuelt miljø
+venv/
+
+# Python cache-filer
+__pycache__/
+*.pyc
+
+# YOLO-resultater og vekter
+runs/
+*.pt
+
